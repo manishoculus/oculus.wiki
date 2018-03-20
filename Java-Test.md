@@ -74,6 +74,15 @@ No one else is in the room to help you. The room has no windows.
 
 Based on the information above, how would you determine which of the three light switches controls the light inside the room?
 
-## Q7. Tell me about a past situation where you had to juggle multiple projects with competing deadlines.
-## Q8. You’ve just picked up a call from a customer who claims to have not received his shipment, even though UPS confirms it was delivered. What do you do?
-## Q9. A customer has just posted a negative review to the company’s Facebook page and you’re in charge of responding. How do you handle it?
+## Q7. Please answer this puzzle:
+A man has a medical condition that requires him to take two kinds of pills, call them P1 and P2. The man must take one P1 pill and one P2 pill each day, or he will die. If he takes more than 1 pill of the same kind per day, he will die. Both pills look exactly the same (same weight, color, shape, size, etc…;).
+
+The pills are taken by first dissolving them in water.
+
+One day, as he is about to take his pills, he takes out one P1 pill from the P1 jar and puts it in a glass of water. Then he accidentally takes out two P2 pills from the P2 jar and puts them in the water. Now, he is in the situation of having a glass of water with three dissolved pills, one P1 pill and two P2 pills. Unfortunately, the pills are very expensive, so the thought of throwing out the water with the 3 pills and starting over is out of the question.
+
+How should the man proceed in order to get the right quantity of P1 and P2 while not wasting any pills?
+
+## Q8. Tell me about a past situation where you had to juggle multiple projects with competing deadlines.
+## Q9. You’ve just picked up a call from a customer who claims to have not received his shipment, even though UPS confirms it was delivered. What do you do?
+## Q10. A customer has just posted a negative review to the company’s Facebook page and you’re in charge of responding. How do you handle it?
